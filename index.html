@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>BMW Sales Dashboard | Maram</title>
+    <style>
+        body {
+            font-family: 'Trebuchet MS', sans-serif;
+            background-color: #e8f4fc;
+            margin: 0;
+            padding: 30px;
+        }
+
+        /* Header */
+        .header {
+            background-color: #1e3a5f;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .header p {
+            margin: 10px 0 0 0;
+            opacity: 0.8;
+            font-size: 14px;
+        }
+
+        /* Section Title */
+        h2 {
+            color: #1e3a5f;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        /* KPI Cards */
+        .kpi-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .kpi-box {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 180px;
+            border-bottom: 3px solid #e8e0f0;
+        }
+
+        .kpi-box h3 {
+            color: #666;
+            font-size: 12px;
+            text-transform: uppercase;
+            margin: 0 0 8px 0;
+        }
+
+        .kpi-box p {
+            color: #1e3a5f;
+            font-size: 26px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        /* Charts */
+        .charts-row {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .chart-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .chart-card h3 {
+            color: #1e3a5f;
+            margin-top: 0;
+            font-size: 16px;
+        }
+
+        .chart-card img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 8px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* Insights */
+        .insight-box {
+            background-color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            border-left: 4px solid #8b3a4a;
+        }
+
+        .insight-box h4 {
+            color: #8b3a4a;
+            margin: 0 0 5px 0;
+            font-size: 15px;
+        }
+
+        .insight-box p {
+            color: #333;
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #1e3a5f;
+            font-size: 13px;
+        }
+
+        .footer span {
+            color: #8b3a4a;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>BMW Sales Dashboard</h1>
+        <p>Sales Analysis 2019-2023</p>
+    </div>
+
+    <h2>Key Numbers</h2>
+    <div class="kpi-container">
+        <div class="kpi-box">
+            <h3>Total Revenue</h3>
+            <p>$376M</p>
+        </div>
+        <div class="kpi-box">
+            <h3>Average Sale</h3>
+            <p>$75,213</p>
+        </div>
+        <div class="kpi-box">
+            <h3>Top Model</h3>
+            <p>BMW Z4</p>
+        </div>
+        <div class="kpi-box">
+            <h3>Cars Sold</h3>
+            <p>15,000</p>
+        </div>
+    </div>
+
+    <h2>Charts</h2>
+    <div class="charts-row">
+        <div class="chart-card">
+            <h3>Top Models</h3>
+            <img src="models_chart.png">
+        </div>
+        <div class="chart-card">
+            <h3>Revenue by Region</h3>
+            <img src="region_chart.png">
+        </div>
+    </div>
+
+    <div class="charts-row">
+        <div class="chart-card">
+            <h3>Yearly Trends</h3>
+            <img src="yearly_chart.png">
+        </div>
+        <div class="chart-card">
+            <h3>Monthly Sales Pattern</h3>
+            <img src="months_chart.png">
+        </div>
+    </div>
+
+    <div class="chart-card">
+        <h3>Revenue by Channel</h3>
+        <img src="channel_chart.png">
+    </div>
+
+    <h2>Key Insights</h2>
+    <div class="insight-box">
+        <h4>Top Model</h4>
+        <p>BMW Z4 generated the highest revenue at $17M with 666 units sold.</p>
+    </div>
+    <div class="insight-box">
+        <h4>Most Selling Region</h4>
+        <p>Africa leads in revenue, while Europe underperforms.</p>
+    </div>
+    <div class="insight-box">
+        <h4>COVID Impact</h4>
+        <p>2020 had the lowest revenue. 2021 showed strong recovery.</p>
+    </div>
+    <div class="insight-box">
+        <h4>Seasonal Pattern</h4>
+        <p>August is peak sales month. February is the slowest.</p>
+    </div>
+
+    <div class="footer">
+        Created by <span>Maram</span> | December 2025
+    </div>
+
+</body>
+
+</html>
